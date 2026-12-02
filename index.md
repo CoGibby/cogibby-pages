@@ -2,7 +2,7 @@
 
 **Hi!** I'm Connor, a CSE student at UC San Diego. This site was built for *Lab 10* as my first GitHub Pages experiment.
 
-![Geisel Library at UCSD](https://upload.wikimedia.org/wikipedia/commons/6/62/UCSD_geisel_library.jpg)
+![Geisel Library at UCSD](https://upload.wikimedia.org/wikipedia/commons/4/44/Geisel_Library%2C_UCSD.jpg)
 
 ## Icebreaker
 
