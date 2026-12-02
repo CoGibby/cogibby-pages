@@ -2,7 +2,7 @@
 
 You found it! **Nice clicking.** This page exists because the lab asked for *at least two files*, and I believe in going above and beyond.
 
-![Geisel Library, home of late-night cramming](https://upload.wikimedia.org/wikipedia/commons/6/62/UCSD_geisel_library.jpg)
+![Geisel Library, home of late-night cramming](https://upload.wikimedia.org/wikipedia/commons/4/44/Geisel_Library%2C_UCSD.jpg)
 
 ## Why this page is fun
 
